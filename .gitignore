@@ -1,0 +1,11 @@
+node_modules/
+.dev.vars
+.wrangler/
+.env
+*.db
+*.db-shm
+*.db-wal
+dev.bat
+dist/
+.DS_Store
+.claude/
